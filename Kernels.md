@@ -26,5 +26,9 @@ The arrays used are as represented in this diagram:
 ![Array structure diagram.](https://xorg.us/a2BeqP.png)
 
 ## Collision Resolution
+Collision resolution is performed in `calculate_pp_collision.cl` for particle-particle collisions, and `calculate_pw_collision.cl` for particle-wall collisions. Each kernel takes a list of collisions to be resolved (`pp_collision` and `pw_collision`, respectively). The collision is then calculated as per the DEM mathematics and the force is atomically added to the relevant particles.
+
+There are a couple of warnings in these kernels. The first warning refers to excessive force caused by a calculation error, these do happen occasionally and the warning may be changed to simply re-calculate the forces until they're of a reasonable magnitude. The second warning refers to excessive overlap. Usually this is because there are a lot of particles and the stiffness isn't high enough to stop them overlapping a lot. There is a risk of particles phasing through one another or a wall if this behaviour is prolonged. This can be avoided by using appropriate values.
 
 ## Particle Iteration
+Particle iteration is performed in `iterate_particle.cl`. The mathematics is fairly simple and there's not much more to the kernel than that. Position and velocity are iterated and the forces are reset to zero for the next iteration. If the domain is periodic then the appropriate checks are performed, if a particle leaves the domain on one side it is teleported back in on the other side.
