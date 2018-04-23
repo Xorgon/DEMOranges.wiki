@@ -1,0 +1,1 @@
+The unit tests in this project use a custom system due to the lack of a simple, easy-to-use C unit testing framework.
