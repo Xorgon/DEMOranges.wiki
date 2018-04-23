@@ -1,0 +1,21 @@
+Running simulations is obviously an important part of this whole project. To facilitate running simulations easily, and without a lot of code repetition, a simulation runner has been developed that takes all of the simulation parameters and runs the simulation. This can be found in `sims/simRunner/`.
+
+## Program Flow
+
+- Variable declarations
+    - All variables must be declared at the beginning of the simulation, many are taken from the input parameters.
+    - All of the buffer objects are prefixed with `g` to separate them from their host counterparts.
+- Build kernels
+    - Kernels are built using the `getKernelWithUtils` utility function from `util/clUtils/`. This builds the kernels with all the necessary kernel utilities.
+    - Iterate particles is built by the simulation program and passed into the simulation runner to allow for greater control of how particles are iterated.
+- Create control volumes
+    - All of the control volume related arrays and buffers are initialized with the required values.
+- Create wall collisions
+    - There is no broad phase collision detection for walls so all particle-wall collisions are made before running the simulation.
+- Create remaining buffers
+    - Any buffers not related to control volumes are created here.
+- Set kernel arguments
+    - All kernel arguments are set, this relates buffers and variables to the relevant kernels.
+    - Note that a couple of these have to be reset every loop because the pointers change.
+- Log particles and setup data
+- Run main simulation loop
