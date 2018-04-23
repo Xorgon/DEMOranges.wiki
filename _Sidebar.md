@@ -1,9 +1,9 @@
-**[Home](https://github.com/Xorgon/DEMOranges/wiki)**
+### **[Home](https://github.com/Xorgon/DEMOranges/wiki)**
 
-**[Building the project](https://github.com/Xorgon/DEMOranges/wiki/Building-the-project)**
+### **[Building the project](https://github.com/Xorgon/DEMOranges/wiki/Building-the-project)**
 
-**[Project Structure](https://github.com/Xorgon/DEMOranges/wiki/Project-Structure)**
+### **[Project Structure](https://github.com/Xorgon/DEMOranges/wiki/Project-Structure)**
 
-**Implementation Details:**
+### **Implementation Details:**
 
-**- [Kernels](https://github.com/Xorgon/DEMOranges/wiki/Kernels)**
+### **- [Kernels](https://github.com/Xorgon/DEMOranges/wiki/Kernels)**
