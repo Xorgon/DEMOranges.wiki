@@ -20,3 +20,5 @@ Running simulations is obviously an important part of this whole project. To fac
 - Log particles and setup data
 - Run main simulation loop
 - Log particles at end time
+
+## Main Simulation Loop
