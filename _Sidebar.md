@@ -4,6 +4,8 @@
 
 ### **[Project Structure](https://github.com/Xorgon/DEMOranges/wiki/Project-Structure)**
 
+### **[Animations](https://github.com/Xorgon/DEMOranges/wiki/Animations)**
+
 ***
 
 ### **Implementation Details:**
