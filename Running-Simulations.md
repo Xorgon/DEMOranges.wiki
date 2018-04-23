@@ -19,3 +19,4 @@ Running simulations is obviously an important part of this whole project. To fac
     - Note that a couple of these have to be reset every loop because the pointers change.
 - Log particles and setup data
 - Run main simulation loop
+- Log particles at end time
