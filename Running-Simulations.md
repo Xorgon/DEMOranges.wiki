@@ -24,3 +24,8 @@ The following sections explain how `simRunner` is structured and how it works.
 - Log particles at end time
 
 ## Main Simulation Loop
+
+## Future Improvements
+
+- To make running simulations more straight-forward, and require fewer input arguments, a simulation properties structure could be created that contains all of the simulation properties not already contained in particle structures.
+- Currently each simulation must be created in C code and then compiled and run. This isn't necessary since all that the simulation programs do is set parameters, create particles and walls, and then call the `simRunner`. This could be simplified by making a generic simulation program that reads in from a set of files (probably `<sim_tag>.particles`, `<sim_tag>.walls`, and `<sim_tag>.properties`) these would contain all of the parameters to run a simulation and could actually be generated in other ways (e.g. doing setup in Python).
