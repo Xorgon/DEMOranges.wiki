@@ -1,5 +1,7 @@
 Running simulations is obviously an important part of this whole project. To facilitate running simulations easily, and without a lot of code repetition, a simulation runner has been developed that takes all of the simulation parameters and runs the simulation. This can be found in `sims/simRunner/`.
 
+The following sections explain how `simRunner` is structured and how it works.
+
 ## Program Flow
 
 - Variable declarations
