@@ -8,4 +8,4 @@ This implementation was created for my Individual Project, the project report ca
 The purpose of this implementation is to achieve a functional DEM implementation for large numbers of particles (10^7) that runs in O(N) time.
 
 #### Why 'DEMOranges'?
-My first DEM implementation was in Python, called '[DEMApples](https://github.com/Xorgon/DEMApples)' ("How do you like dem apples") and DEMOranges seemed like the natural progression.
+My first DEM implementation was in Python, called '[DEMApples](https://github.com/Xorgon/DEMApples)' ("How do you like dem apples?") and DEMOranges seemed like the natural progression.
