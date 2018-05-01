@@ -2,8 +2,8 @@
 
 ### Step-by-step instructions
 
-- [Windows with AMD GPU](https://github.com/Xorgon/DEMOranges/wiki/Building-Windows-with-AMD-GPU)
-
+- [Windows with AMD GPU](https://github.com/Xorgon/DEMOranges/wiki/Building-on-Windows-with-AMD-GPU)
+- [Windows with NVIDIA GPU](https://github.com/Xorgon/DEMOranges/wiki/Building-on-Windows-with-NVIDIA-GPU)
 ***
 
 
