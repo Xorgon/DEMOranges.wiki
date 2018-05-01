@@ -1,4 +1,14 @@
 ## Building the project
+
+***
+
+### Step-by-step instructions
+
+- [Windows with AMD GPU](https://github.com/Xorgon/DEMOranges/wiki/Building-Windows-with-AMD-GPU)
+
+***
+
+
 This project uses CMake to easily build and compile. Building and compiling has been tested with the following systems:
 
 - Windows, MSVC, AMD
