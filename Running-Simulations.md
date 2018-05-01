@@ -24,7 +24,7 @@ The following sections explain how `simRunner` is structured and how it works.
 - Log particles at end time
 
 ## Main Simulation Loop
-
+_To be added._
 ## Future Improvements
 
 - To make running simulations more straight-forward, and require fewer input arguments, a simulation properties structure could be created that contains all of the simulation properties not already contained in particle structures.
