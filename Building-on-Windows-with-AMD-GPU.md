@@ -1,4 +1,4 @@
-The following are step-by-step instructions for building the project on Windows/AMD.
+The following are step-by-step instructions for building the project on Windows with an AMD GPU.
 
 ***
 
