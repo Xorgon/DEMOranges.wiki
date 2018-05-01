@@ -4,6 +4,7 @@
 
 - [Windows with AMD GPU](https://github.com/Xorgon/DEMOranges/wiki/Building-on-Windows-with-AMD-GPU)
 - [Windows with NVIDIA GPU](https://github.com/Xorgon/DEMOranges/wiki/Building-on-Windows-with-NVIDIA-GPU)
+- [Linux](https://github.com/Xorgon/DEMOranges/wiki/Building-on-Linux)
 ***
 
 
