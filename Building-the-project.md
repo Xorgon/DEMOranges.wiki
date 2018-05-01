@@ -1,7 +1,5 @@
 ## Building the project
 
-***
-
 ### Step-by-step instructions
 
 - [Windows with AMD GPU](https://github.com/Xorgon/DEMOranges/wiki/Building-Windows-with-AMD-GPU)
