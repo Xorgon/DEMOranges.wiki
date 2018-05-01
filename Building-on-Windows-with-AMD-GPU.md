@@ -7,7 +7,7 @@ The following are step-by-step instructions for building the project on Windows 
 3) Install AMD OpenCL SDK ([_AMD download page currently broken_](https://community.amd.com/thread/227948)). Ensure that the environment variable `OCL_ROOT` points to the installation path of the SDK (the directory containing the `include/` and `lib/` directories. Also ensure that you have the latest drivers for your GPU.
 4) Build the project.
 
-    1) [Download the source](https://github.com/Xorgon/DEMOranges/archive/master.zip) and unzip it.
+    1) [Download the source](https://github.com/Xorgon/DEMOranges/archive/master.zip) and unzip it. Alternatively, if git is installed, simply do `git clone https://github.com/Xorgon/DEMOranges`.
     2) Create a directory within the 'DEMOranges' directory called 'cmake-build' (or something similar).
     3) Navigate into the 'cmake-build' directory in command prompt and run `cmake ../`. This creates the CMake build files based on the CMakeLists.txt in the 'DEMOranges' directory.
     4) While in the 'cmake-build' directory run `cmake --build ./ --target <target name>`. `<target name>` can be any target from [this list](https://github.com/Xorgon/DEMOranges/wiki/Targets). I recommend building `run_tests` first to check whether your system is correctly set up.
