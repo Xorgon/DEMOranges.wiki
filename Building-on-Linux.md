@@ -3,7 +3,7 @@ The following are step-by-step instructions for building the project on Linux. T
 ***
 
 1) Install CMake (installation instructions can be found [here](https://cmake.org/install/)).
-2) Install the appropriate OpenCL SDK for your system. For NVIDIA instructions can be found [here](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html). [_The AMD download page is currently broken_](https://community.amd.com/thread/227948).
+2) Install the appropriate OpenCL SDK for your system. For NVIDIA instructions can be found [here](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html). The AMD SDK should be shipped with AMD GPU drivers ([reference](https://community.amd.com/thread/228114#2863624)).
 3) Build the project.
 
     1) [Download the source](https://github.com/Xorgon/DEMOranges/archive/master.zip) and unzip it. Alternatively, if git is installed, simply do `git clone https://github.com/Xorgon/DEMOranges`.
