@@ -9,3 +9,6 @@ The purpose of this implementation is to achieve a functional DEM implementation
 
 #### Why 'DEMOranges'?
 My first DEM implementation was in Python, called '[DEMApples](https://github.com/Xorgon/DEMApples)' ("How do you like dem apples?") and DEMOranges seemed like the natural progression.
+
+#### Naming Conventions
+The naming conventions used in this project are a bit of a mess, trapped between C and OpenCL. Many of the OpenCL functions use camelCase but data types use_underscores as do C convention variables. I have attempted to follow each of these where appropriate but it does end up with some ugly function names like pp_collisionsToDevice (pp_collisions being a variable name and <variable or type>ToDevice following OpenCL function conventions) for which I wholeheartedly apologize.
