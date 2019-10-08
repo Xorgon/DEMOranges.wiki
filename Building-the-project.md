@@ -15,6 +15,13 @@ This project uses CMake to easily build and compile. Building and compiling has 
 - Windows, gcc, NVIDIA
 - Linux, gcc, NVIDIA
 
+***
+
+
+I would recommend using [JetBrain's CLion IDE](https://www.jetbrains.com/clion/) if you haven't already chosen an IDE. It is a well designed IDE that makes it even easier to work with CMake. For example, it is easy to choose a compiler (gcc through MinGW or Cygwin, MSVC, etc.). It's also free for students!
+
+***
+
 For Linux systems CMake should be able to find the OpenCL SDK with `find_package(OpenCL REQUIRED)` however on Windows an Environment Variable `OCL_ROOT` should be set that points to the diretory containing the lib and include directories.
 Again, Windows compilation has only been tested with the AMD OpenCL SDK installed so the NVIDIA OpenCL SDK may need slight modifications to `CMakeLists.txt`.
 
