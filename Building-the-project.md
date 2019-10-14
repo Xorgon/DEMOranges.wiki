@@ -37,3 +37,7 @@ if (NOT(WIN32))
     target_link_libraries(<target_name> m)
 endif()
 ```
+
+***
+
+The preprocessor macro `PROJECT_DIR` has been defined to allow for variation in build directory structures (e.g. CLion vs Visual Studio). This is designed to replace any relative directory strings used at runtime. For example, `PROJECT_DIR "/util/kernelUtils.cl"` instead of `"../util/kernelUtils.cl"`. This is defined in [CMakeLists.txt](https://github.com/Xorgon/DEMOranges/blob/master/CMakeLists.txt#L61) and is just a string containing the project root directory path (note that the compiler concatenates adjacent strings, `"a" "b"` = `"ab"`).
