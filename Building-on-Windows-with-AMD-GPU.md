@@ -2,7 +2,7 @@ The following are step-by-step instructions for building the project on Windows 
 
 ***
 
-1) Install a C compiler. I recommend MinGW for this purpose (instructions are [here](http://www.mingw.org/wiki/Getting_Started)).
+1) Install a C compiler. I recommend MinGW for this purpose (instructions are [here](https://osdn.net/projects/mingw/)).
 2) Install CMake (installers can be found [here](https://cmake.org/download/)).
 3) Install AMD OpenCL SDK (can be downloaded from [here](https://github.com/GPUOpen-LibrariesAndSDKs/OCL-SDK/releases)). Ensure that the environment variable `OCL_ROOT` points to the installation path of the SDK (the directory containing the `include/` and `lib/` directories. Also ensure that you have the latest drivers for your GPU.
 4) Build the project.
